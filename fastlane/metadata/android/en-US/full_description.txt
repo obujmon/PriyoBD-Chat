@@ -1,0 +1,1 @@
+PriyoBD Chat is a free native Android IRC client for the PriyoBD Bangladesh and Bengali chat community worldwide. Join #Bangladesh over TLS (irc.priyobd.com:6697) with just a nickname, optional NickServ identify, private messages, user list and notifications. No registration required. Website: https://priyobd.com
